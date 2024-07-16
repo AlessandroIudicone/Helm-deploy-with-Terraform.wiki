@@ -1,25 +1,20 @@
-# Multi-cluster approach
-
-Having a multi-cluster set up is an useful approach that shows his strength both when performing deployments and in case of fault events but there are some key aspects to keep in consideration.
+Having a multi-cluster set up is an useful approach that shows his strength both when performing deployments and in case of fault events, but there are some key aspects to keep in consideration.
 
 ## Load Balancer
 
-A load balancer is a key component in multi-cluster set ups.
+A load balancer is a key component in multi-cluster set ups.  
 When setting up the load balancer it can be useful to plan in advance which deployment strategy to pursue in the future for the application, based on the infrastructure, the complexity of the application and the user expectations.
 
 For example, if we plan to apply a blue-green strategy, the load balancer should be able to switch fastly and reliably between the different clusters; instead, if we plan to apply canary deployment, the load balancer should be able to identify the criteria on which the requests will be redirected to the different user or device categories; again, in case of big bang deployment, rolling deployment and feature toggle the load balancer is less crucial but we should be able respectively to minimize downtime, monitor and control the progressing rollout, act on the different toggles.
 
 ## Resources redundancy
 
-Robustness and redundancy of resources
+Robustness and redundancy of resources should be granted, like for example:
 
-Worker nodes should also be reliable and the applications should developed keeping in mind of concurrency operations, allowing multiple replica to run alongside each other and, in case of failures, a seamless shift of the workload between the nodes. Health checks and self-healing mechanisms are needed to manage issues promptly.
-
-A robust networking setup involving redundancy and fault-tolerancy should be another requirement of a multi-cluster infrastructre.
-
-The persistent storage should be resilient and redundant, ensuring that the data remains accessible even if one storage node fails.
-
-
+- worker nodes should be reliable, with health checks and self-healing mechanisms in place to manage issues promptly;
+- the applications should be developed keeping in mind of concurrency operations, allowing multiple replica to run alongside each other and, in case of failures, a seamless shift of the workload between the nodes;
+- a robust networking setup involving redundancy and fault-tolerancy should be another requirement of a multi-cluster infrastructre;
+- the persistent storage should be resilient and redundant, ensuring that the data remains accessible even if one storage node fails.
 
 ## Other principles
 
@@ -33,4 +28,10 @@ Finally, disaster recovery management is a critical aspect too, which involves r
 
 ## Conclusion
 
-For concluding with my opinion, in infrastructure management (generally in the IT and in other fields) keeping things as simple as possible, versioning all the modifications when possible and documenting all the manual interventions (when not possible to version them as a code) are things that helps to keep higher standards (in terms of efficiency, comprehension, reproducibility) on the infrastructure, the application and the project in general.
+In my opinion, in complex infrastructure management (generally in the IT and in other fields):
+
+- keeping things as simple as possible;
+- versioning all the modifications when possible;
+- documenting all the manual interventions (when not possible to version them as a code);
+
+are things that helps to keep higher standards (in terms of efficiency, comprehension, reproducibility) on the infrastructure, the application and the project in general.
