@@ -3,8 +3,7 @@ Having a multi-cluster set up is an useful approach that shows his strength both
 ## Load Balancer
 
 A load balancer is a key component in multi-cluster set ups.  
-When setting up the load balancer it can be useful to plan in advance which deployment strategy to pursue in the future for the application, based on the infrastructure, the complexity of the application and the user expectations.
-
+When setting up the load balancer it can be useful to plan in advance which deployment strategy to pursue in the future for the application, based on the infrastructure, the complexity of the application and the user expectations.  
 For example, if we plan to apply a blue-green strategy, the load balancer should be able to switch fastly and reliably between the different clusters; instead, if we plan to apply canary deployment, the load balancer should be able to identify the criteria on which the requests will be redirected to the different user or device categories; again, in case of big bang deployment, rolling deployment and feature toggle the load balancer is less crucial but we should be able respectively to minimize downtime, monitor and control the progressing rollout, act on the different toggles.
 
 ## Resources redundancy
