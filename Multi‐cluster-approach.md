@@ -1,3 +1,26 @@
+# Multi-cluster with Terraform
+
+With Terraform you can manage multi-cluster setups by defining multiple providers for multiple k8s clusters and then refer them by aliases
+
+```HCL
+provider "kubernetes" {
+  config_context_auth_info = "ops1"
+  config_context_cluster   = "mycluster1"
+  alias = "cluster1"
+}
+provider "kubernetes" {
+  config_context_auth_info = "ops2"
+  config_context_cluster   = "mycluster2"
+  alias = "cluster2"
+}
+resource "kubernetes_secret" "example" {
+  ...
+  provider = kubernetes.cluster1
+}
+```
+
+# Multi-cluster management
+
 Having a multi-cluster set up is an useful approach that shows his strength both when performing deployments and in case of fault events, but there are some key aspects to keep in consideration.
 
 ## Load Balancer
