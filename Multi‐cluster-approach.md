@@ -19,18 +19,18 @@ Robustness and redundancy of resources should be granted, like for example:
 
 Geographically distribution of the resources (like workloads and storage) is an aspect to keep in consideration when the users of the applications are located across different regions.
 
-Having access to easy scaling through dynamic resources provisioning (like with Autoscaling) is useful to meet changing resources demands and facing utilization peaks while keeping costs low in intervals of low usage.
+Having access to easy scaling through dynamic resources provisioning (like with Autoscaling) is useful to meet changing resources demands and facing utilization peaks while keeping costs low during low usage intervals.
 
-Continuous monitoring of clusters health and performance coupled with an effective alerting system, enable quick response to potential issues before they escalate into significant problems.
+Continuous monitoring of clusters health and performance, coupled with an effective alerting system, allows quick responses to potential issues before they escalate into significant problems.
 
-Finally, disaster recovery management is a critical aspect too, which involves regular backups of critical data, the ability to quickly restore operations in the event of a major failure, and the regular testing of disaster recovery procedures.
+Finally, disaster recovery management is an important aspect too, which can be accomplished through regular backups of critical data, the ability to quickly restore operations in the event of a major failure, and the regular testing of disaster recovery procedures.
 
 ## Conclusion
 
-In my opinion, in complex infrastructure management (generally in the IT and in other fields):
+For my opinion, in complex infrastructure management (generally in the IT and in other fields):
 
 - keeping things as simple as possible;
 - versioning all the modifications when possible;
-- documenting all the manual interventions (when not possible to version them as a code);
+- documenting all the manual interventions;
 
-are things that helps to keep higher standards (in terms of efficiency, comprehension, reproducibility) on the infrastructure, the application and the project in general.
+are things that helps to keep higher standards (in terms of efficiency, comprehension and reproducibility) on the infrastructure, the application and the project in general.
