@@ -21,7 +21,7 @@ resource "kubernetes_secret" "example" {
 
 # Multi-cluster management
 
-Having a multi-cluster set up is an useful approach that shows his strength both when performing deployments and in case of fault events, but there are some key aspects to keep in consideration.
+Having a multi-cluster set up for services published to the internet is an useful approach that shows his strength both when performing deployments and in case of fault events, but there are some key aspects to keep in consideration.
 
 ## Load Balancer
 
